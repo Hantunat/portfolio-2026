@@ -302,6 +302,22 @@ function About() {
         <span className="sec-line"></span>
       </div>
       <div className="about about-grid">
+        <div className="about-mainbox">
+          <span className="about-label">GAME DEVELOPMENT</span>
+          <h3 className="about-title">Unreal Engine 5</h3>
+          <p className="about-desc">
+            Khoảng 6 tháng tự học. Làm việc song song giữa Blueprint và C++ — hiểu cách Unreal quản lý object qua Garbage Collection, UCLASS, UPROPERTY, UFUNCTION, Delegates.
+          </p>
+          <div className="about-tags">
+            <span>Blueprint</span>
+            <span>C++ Framework</span>
+            <span>Actor / Component</span>
+            <span>GameMode</span>
+            <span>UPROPERTY</span>
+            <span>Line Trace</span>
+            <span>Timer</span>
+          </div>
+        </div>
         <div className="strength-list">
           {STRENGTHS.map((s, i) => (
             <div className="strength-item" key={i}>
@@ -483,6 +499,14 @@ function Education() {
 }
 
 function Contact() {
+  // Liên hệ cân đối, email cập nhật mới
+  const CONTACTS = [
+    { k: "EMAIL", v: "nguyenducanhtuan.dev@gmail.com", href: "mailto:nguyenducanhtuan.dev@gmail.com" },
+    { k: "PHONE", v: "0347 551 999", href: "tel:+84347551999" },
+    { k: "GITHUB", v: "github.com/Hantunat", href: "https://github.com/Hantunat" },
+    { k: "LOCATION", v: "Hà Nội, Vietnam", href: "#" },
+    { k: "X (TWITTER)", v: "x.com/AnhTunNguync8", href: "https://x.com/AnhTunNguync8" }
+  ];
   return (
     <section id="contact" className="sec">
       <div className="sec-head">
@@ -491,7 +515,7 @@ function Contact() {
         <span className="sec-line"></span>
       </div>
       <div className="contact contact-grid">
-        <div className="contact-list modern-list">
+        <div className="contact-list modern-list contact-table">
           {CONTACTS.map((c, i) => (
             <a key={i} href={c.href} target={c.href.startsWith("http") ? "_blank" : undefined} rel="noopener">
               <span className="k">{c.k}</span>
