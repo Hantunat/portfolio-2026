@@ -303,21 +303,7 @@ function About() {
       </div>
       <div className="about">
         <div className="about-body">
-          <p>
-            Mình bắt đầu code từ năm nhất, nhưng <span className="hl">thật sự yêu</span>{" "}
-            công việc này khi bắt đầu nghịch <b>Unreal Engine 5</b> — nơi mà code C++
-            biến thành một viên đạn bay, một con AI biết tìm bạn, hay một hệ thống
-            damage chia sẻ giữa nhiều actor.
-          </p>
-          <p>
-            Mục tiêu của mình không phải là làm "game đẹp" — mà là hiểu sâu{" "}
-            <b>framework của Unreal</b>, cách nó quản lý object, cách Blueprint
-            và C++ giao tiếp, và cách viết code để team khác dễ đọc, dễ mở rộng.
-          </p>
-          <p>
-            Ngoài lập trình, mình chơi game khá nhiều — và hay <b>phân tích
-            cơ chế gameplay</b> khi chơi. Đó là cách mình học design.
-          </p>
+          {/* Đã xóa phần mô tả giới thiệu bản thân theo yêu cầu */}
         </div>
         <div className="strength-list">
           {STRENGTHS.map((s, i) => (
@@ -508,16 +494,7 @@ function Contact() {
         <span className="sec-line"></span>
       </div>
       <div className="contact modern-contact">
-        <div className="contact-msg">
-          <h2 className="modern-title">
-            <span className="hl">Kết nối với mình</span>
-          </h2>
-          <p className="modern-desc">
-            Đừng ngần ngại liên hệ để trao đổi về dự án, hợp tác hoặc cơ hội nghề nghiệp.<br/>
-            <b>Luôn sẵn sàng phản hồi nhanh chóng!</b>
-          </p>
-          <a className="modern-cta" href="mailto:your.email@example.com">Gửi Email</a>
-        </div>
+        {/* Đã xóa phần kết nối và nút Gửi Email theo yêu cầu */}
         <div className="contact-list modern-list">
           {CONTACTS.map((c, i) => (
             <a key={i} href={c.href} target={c.href.startsWith("http") ? "_blank" : undefined} rel="noopener">
