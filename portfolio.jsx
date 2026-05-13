@@ -159,7 +159,17 @@ const CONTACTS = [
   { k: "Phone", v: "0347 551 999", href: "tel:+84347551999" },
   { k: "GitHub", v: "github.com/Hantunat", href: "https://github.com/Hantunat" },
   { k: "Location", v: "Hà Nội, Vietnam", href: "#" },
-];
+    {
+      k: "GitHub",
+      v: "github.com/Hantunat",
+      href: "https://github.com/Hantunat"
+    },
+    {
+      k: "X (Twitter)",
+      v: "x.com/AnhTunNguync8",
+      href: "https://x.com/AnhTunNguync8"
+    }
+  ];
 
 // ─────────────────────────────────────────────────────────────────────────────
 // APP
@@ -497,18 +507,18 @@ function Contact() {
         <h2 className="sec-title">Liên hệ</h2>
         <span className="sec-line"></span>
       </div>
-      <div className="contact">
+      <div className="contact modern-contact">
         <div className="contact-msg">
-          <h2>
-            <span className="hl">Mở cho cơ hội</span><br/>
-            thực tập.
+          <h2 className="modern-title">
+            <span className="hl">Kết nối với mình</span>
           </h2>
-          <p>
-            Nếu công ty bạn đang tìm một bạn sinh viên chịu khó, có định hướng
-            về Game Development — mình rất sẵn sàng trao đổi. Thường trả lời trong 24 giờ.
+          <p className="modern-desc">
+            Đừng ngần ngại liên hệ để trao đổi về dự án, hợp tác hoặc cơ hội nghề nghiệp.<br/>
+            <b>Luôn sẵn sàng phản hồi nhanh chóng!</b>
           </p>
+          <a className="modern-cta" href="mailto:your.email@example.com">Gửi Email</a>
         </div>
-        <div className="contact-list">
+        <div className="contact-list modern-list">
           {CONTACTS.map((c, i) => (
             <a key={i} href={c.href} target={c.href.startsWith("http") ? "_blank" : undefined} rel="noopener">
               <span className="k">{c.k}</span>

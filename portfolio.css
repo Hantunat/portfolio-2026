@@ -1,3 +1,44 @@
+/* ---------- modern contact custom ---------- */
+.modern-contact {
+  background: var(--surface);
+  border-radius: 18px;
+  box-shadow: 0 4px 32px 0 rgba(0,0,0,0.10);
+  padding: 48px 32px;
+  margin-top: 32px;
+  align-items: flex-start;
+}
+.modern-title {
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin-bottom: 18px;
+  color: var(--accent);
+}
+.modern-desc {
+  font-size: 1.15rem;
+  color: var(--text-dim);
+  margin-bottom: 28px;
+}
+.modern-cta {
+  display: inline-block;
+  background: var(--accent);
+  color: #fff;
+  font-weight: 700;
+  padding: 14px 32px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 1.1rem;
+  box-shadow: 0 2px 8px 0 rgba(0,0,0,0.08);
+  transition: background 0.2s, color 0.2s, transform 0.2s;
+}
+.modern-cta:hover {
+  background: #fff;
+  color: var(--accent);
+  border: 2px solid var(--accent);
+  transform: translateY(-2px) scale(1.04);
+}
+.modern-list {
+  margin-top: 12px;
+}
 /* === Cyber / Game Dev portfolio === */
 *,*::before,*::after{box-sizing:border-box}
 html,body{margin:0;padding:0}
