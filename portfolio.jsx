@@ -159,17 +159,7 @@ const CONTACTS = [
   { k: "Phone", v: "0347 551 999", href: "tel:+84347551999" },
   { k: "GitHub", v: "github.com/Hantunat", href: "https://github.com/Hantunat" },
   { k: "Location", v: "Hà Nội, Vietnam", href: "#" },
-    {
-      k: "GitHub",
-      v: "github.com/Hantunat",
-      href: "https://github.com/Hantunat"
-    },
-    {
-      k: "X (Twitter)",
-      v: "x.com/AnhTunNguync8",
-      href: "https://x.com/AnhTunNguync8"
-    }
-  ];
+];
 
 // ─────────────────────────────────────────────────────────────────────────────
 // APP
@@ -301,22 +291,23 @@ function About() {
         <h2 className="sec-title">Giới thiệu</h2>
         <span className="sec-line"></span>
       </div>
-      <div className="about about-grid">
-        <div className="about-box">
-          <span className="about-label">GAME DEVELOPMENT</span>
-          <h3 className="about-title">Unreal Engine 5</h3>
-          <p className="about-desc">
-            Khoảng 6 tháng tự học. Làm việc song song giữa Blueprint và C++ — hiểu cách Unreal quản lý object qua Garbage Collection, UCLASS, UPROPERTY, UFUNCTION, Delegates.
+      <div className="about">
+        <div className="about-body">
+          <p>
+            Mình bắt đầu code từ năm nhất, nhưng <span className="hl">thật sự yêu</span>{" "}
+            công việc này khi bắt đầu nghịch <b>Unreal Engine 5</b> — nơi mà code C++
+            biến thành một viên đạn bay, một con AI biết tìm bạn, hay một hệ thống
+            damage chia sẻ giữa nhiều actor.
           </p>
-          <div className="about-tags">
-            <span>Blueprint</span>
-            <span>C++ Framework</span>
-            <span>Actor / Component</span>
-            <span>GameMode</span>
-            <span>UPROPERTY</span>
-            <span>Line Trace</span>
-            <span>Timer</span>
-          </div>
+          <p>
+            Mục tiêu của mình không phải là làm "game đẹp" — mà là hiểu sâu{" "}
+            <b>framework của Unreal</b>, cách nó quản lý object, cách Blueprint
+            và C++ giao tiếp, và cách viết code để team khác dễ đọc, dễ mở rộng.
+          </p>
+          <p>
+            Ngoài lập trình, mình chơi game khá nhiều — và hay <b>phân tích
+            cơ chế gameplay</b> khi chơi. Đó là cách mình học design.
+          </p>
         </div>
         <div className="strength-list">
           {STRENGTHS.map((s, i) => (
@@ -499,14 +490,6 @@ function Education() {
 }
 
 function Contact() {
-  // Liên hệ cân đối, email cập nhật mới
-  const CONTACTS = [
-    { k: "EMAIL", v: "nguyenducanhtuan.dev@gmail.com", href: "mailto:nguyenducanhtuan.dev@gmail.com" },
-    { k: "PHONE", v: "0347 551 999", href: "tel:+84347551999" },
-    { k: "GITHUB", v: "github.com/Hantunat", href: "https://github.com/Hantunat" },
-    { k: "LOCATION", v: "Hà Nội, Vietnam", href: "#" },
-    { k: "X (TWITTER)", v: "x.com/AnhTunNguync8", href: "https://x.com/AnhTunNguync8" }
-  ];
   return (
     <section id="contact" className="sec">
       <div className="sec-head">
@@ -514,17 +497,25 @@ function Contact() {
         <h2 className="sec-title">Liên hệ</h2>
         <span className="sec-line"></span>
       </div>
-      <div className="contact contact-grid">
-        <div className="contact-box">
-          <div className="contact-list modern-list contact-table">
-            {CONTACTS.map((c, i) => (
-              <a key={i} href={c.href} target={c.href.startsWith("http") ? "_blank" : undefined} rel="noopener">
-                <span className="k">{c.k}</span>
-                <span className="v">{c.v}</span>
-                <span className="arr">→</span>
-              </a>
-            ))}
-          </div>
+      <div className="contact">
+        <div className="contact-msg">
+          <h2>
+            <span className="hl">Mở cho cơ hội</span><br/>
+            thực tập.
+          </h2>
+          <p>
+            Nếu công ty bạn đang tìm một bạn sinh viên chịu khó, có định hướng
+            về Game Development — mình rất sẵn sàng trao đổi. Thường trả lời trong 24 giờ.
+          </p>
+        </div>
+        <div className="contact-list">
+          {CONTACTS.map((c, i) => (
+            <a key={i} href={c.href} target={c.href.startsWith("http") ? "_blank" : undefined} rel="noopener">
+              <span className="k">{c.k}</span>
+              <span className="v">{c.v}</span>
+              <span className="arr">→</span>
+            </a>
+          ))}
         </div>
       </div>
     </section>
