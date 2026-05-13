@@ -301,10 +301,7 @@ function About() {
         <h2 className="sec-title">Giới thiệu</h2>
         <span className="sec-line"></span>
       </div>
-      <div className="about">
-        <div className="about-body">
-          {/* Đã xóa phần mô tả giới thiệu bản thân theo yêu cầu */}
-        </div>
+      <div className="about about-grid">
         <div className="strength-list">
           {STRENGTHS.map((s, i) => (
             <div className="strength-item" key={i}>
@@ -493,8 +490,7 @@ function Contact() {
         <h2 className="sec-title">Liên hệ</h2>
         <span className="sec-line"></span>
       </div>
-      <div className="contact modern-contact">
-        {/* Đã xóa phần kết nối và nút Gửi Email theo yêu cầu */}
+      <div className="contact contact-grid">
         <div className="contact-list modern-list">
           {CONTACTS.map((c, i) => (
             <a key={i} href={c.href} target={c.href.startsWith("http") ? "_blank" : undefined} rel="noopener">
