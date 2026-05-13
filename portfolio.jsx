@@ -302,7 +302,7 @@ function About() {
         <span className="sec-line"></span>
       </div>
       <div className="about about-grid">
-        <div className="about-mainbox">
+        <div className="about-box">
           <span className="about-label">GAME DEVELOPMENT</span>
           <h3 className="about-title">Unreal Engine 5</h3>
           <p className="about-desc">
@@ -515,14 +515,16 @@ function Contact() {
         <span className="sec-line"></span>
       </div>
       <div className="contact contact-grid">
-        <div className="contact-list modern-list contact-table">
-          {CONTACTS.map((c, i) => (
-            <a key={i} href={c.href} target={c.href.startsWith("http") ? "_blank" : undefined} rel="noopener">
-              <span className="k">{c.k}</span>
-              <span className="v">{c.v}</span>
-              <span className="arr">→</span>
-            </a>
-          ))}
+        <div className="contact-box">
+          <div className="contact-list modern-list contact-table">
+            {CONTACTS.map((c, i) => (
+              <a key={i} href={c.href} target={c.href.startsWith("http") ? "_blank" : undefined} rel="noopener">
+                <span className="k">{c.k}</span>
+                <span className="v">{c.v}</span>
+                <span className="arr">→</span>
+              </a>
+            ))}
+          </div>
         </div>
       </div>
     </section>
